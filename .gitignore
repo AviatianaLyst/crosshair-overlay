@@ -9,3 +9,7 @@ config.corrupt-*.json
 Assets/
 *.user
 *.suo
+build/
+*.exe
+*.dll
+*.pdb
