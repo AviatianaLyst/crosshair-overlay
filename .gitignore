@@ -1,0 +1,11 @@
+bin/
+obj/
+artifacts/
+dist/
+.vs/
+config.json
+config.json.tmp
+config.corrupt-*.json
+Assets/
+*.user
+*.suo
